@@ -1,0 +1,6 @@
+{
+  "name": "KinoStream",
+  "description": "Universal media player and file server client for Android and desktop with seamless multi-codec video and audio playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
